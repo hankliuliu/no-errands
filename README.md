@@ -1,5 +1,10 @@
 # 不求人 no-errands
 
+> [!NOTE]
+> **這是我個人的小實驗，為了自己的工作流程而做，還很不完善，也不是產品。** 核心功能依賴第三方工具（[agent-browser](https://github.com/vercel-labs/agent-browser)、[agent-desktop](https://github.com/vercel-labs/agent-desktop)）。沒有打算上架任何 skill 市集或商業化，也不接受相關合作邀約。
+>
+> **This is a small personal experiment built for my own workflow.** It is rough, unfinished, and not a product. It relies on third-party tools ([agent-browser](https://github.com/vercel-labs/agent-browser), [agent-desktop](https://github.com/vercel-labs/agent-desktop)). I have no plans to list it on skill marketplaces or commercialize it, and I'm not looking for partnership or listing offers.
+
 > 「我沒辦法點瀏覽器裡的按鈕，這一步要請你自己做。」
 > ——你的 agent，大概也講過這句
 
